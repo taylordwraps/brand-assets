@@ -1,19 +1,32 @@
-# 🎨 Taylor'd Wraps Brand Assets
+<!-- readme-standard: 2026-11-02 -->
+<div align="center">
 
-**The home for Taylor'd Wraps' logos, marks and brand guidance.** Kept ready by a friend's lab as a
-gift. The shop decides what stays here and is welcome to reshape it.
+<img src="assets/banner.svg" width="100%" alt="Taylor'd Wraps brand assets: a six-sided figure draws itself, the hexagon from the shop's logo, and its corners arrive one by one.">
 
-[![The shop](https://img.shields.io/badge/🌐_The_shop-taylordwraps.com-B00069?style=flat)](https://taylordwraps.com)
-[![Guidelines](https://img.shields.io/badge/📘_Read-Brand%20Guidelines-EB278E?style=flat)](BRAND-GUIDELINES.md)
-[![Status](https://img.shields.io/badge/Status-🚧%20Draft-yellow?style=flat)](#roadmap)
+# Taylor'd Wraps brand assets
+
+*The shop's logo files, kept ready: the marks as they are, not a redesign. Nothing here is final until Taylor says so.*
+
+[![Marks](https://img.shields.io/badge/Marks-all_rights_reserved-ec4899?style=flat-square)](./LICENSE)
+![Wording](https://img.shields.io/badge/Wording-draft-9d174d?style=flat-square)
+[![Live](https://img.shields.io/badge/Live-taylordwraps.com-be185d?style=flat-square)](https://taylordwraps.com)
+![For](https://img.shields.io/badge/For-The_shop%2C_its_customers_and_press-64748b?style=flat-square)
+
+<img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** Taylor'd Wraps › `brand-assets` · public · `main` is the working branch
+
+</div>
+
+## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
+
+1. <img src="assets/icons/shapes.svg" width="16" height="16" alt=""> **What this is.** The shop's logo and GitHub avatar, two dark-background versions made from the logo, and plain guidance on using them. Kept ready by a friend's lab as a gift; the shop decides what stays here and is welcome to reshape it.
+2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** The shop's own people, its customers and press: anyone who needs to say who did a wrap.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Read [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md). Use the files in `logos/` unmodified. Anything under `logos/derived/` is a working version that waits for Taylor's approval.
 
 > **A draft, not the shop's own wording and not legal advice.** The licence and trademark text here
-> follows a shape other organizations in the lab's care use and has not been reviewed by a lawyer.
+> follows a shape other organisations in the lab's care use and has not been reviewed by a lawyer.
 > Nothing here claims the shop's endorsement until the shop says so.
 
----
-
-## 🏷️ Who owns the marks, and what may be done
+## <img src="assets/icons/tags.svg" width="24" height="24" alt=""> Who owns the marks, and what may be done
 
 **Taylor'd Wraps**, its logo and its taglines belong to **Taylor'd Wraps** (Warminster, PA). No
 registration is claimed in these files.
@@ -23,27 +36,35 @@ registration is claimed in these files.
 - **Everything else needs the shop's permission first:** merchandise, partnerships, commercial use,
   modified versions. Reach the shop through [taylordwraps.com](https://taylordwraps.com).
 
-## 📁 What's here
+## <img src="assets/icons/files.svg" width="24" height="24" alt=""> What's here
 
 ```
 brand-assets/
-├── README.md              ← you are here
-├── BRAND-GUIDELINES.md    ← how to use (and not use) the marks
-├── LICENSE                ← all rights reserved
-├── TRADEMARKS.md          ← the name, logo and taglines
-└── (the logo files below)
+├── README.md                  ← you are here
+├── BRAND-GUIDELINES.md        ← how to use (and not use) the marks
+├── LICENSE                    ← all rights reserved (draft wording)
+├── TRADEMARKS.md              ← the name, logo and taglines (draft wording)
+├── PROVENANCE.md              ← where every picture came from, and its approval status
+├── PUBLIC-LANE-MEDIA.txt      ← the folder of pictures this repository publishes on purpose
+├── logos/                     ← the shop's own files
+│   └── derived/               ← versions made from the logo, pending Taylor's approval
+└── assets/                    ← this page's banner and icons, not brand material
 ```
 
-| File | What it is (verified ✅ / to check ⏳) |
-|---|---|
-| `361242735_771522771641024_7265629706370527582_n.png` | ✅ Full-colour logo on white, 1037×566. ⏳ The numeric name looks like a social-media save, not a master |
-| `taylordwraps-github-avatar.png` | ✅ Full-colour logo on white, square, 1024×1024: the GitHub organization's picture |
-| `Dark Mode Taylor’d Wraps Logo.png` | ✅ Full-colour logo with a white outline on black, 1254×1254. ⏳ A working version: not yet confirmed as one of the shop's own |
-| `Taylord Wraps Inverted Logo.png` | ✅ One-colour white logo on black, 1254×1254. ⏳ A working version: not yet confirmed as one of the shop's own |
+| File | What it is (verified ✅ / to check ⏳) | Status |
+|---|---|---|
+| `logos/taylordwraps-logo-full-colour.png` | ✅ Full-colour logo on white, 1037×566, from the shop's Facebook page. ⏳ A social-media save, not a master file | The shop's |
+| `logos/taylordwraps-github-avatar.png` | ✅ Full-colour logo on white, square, 1024×1024: the GitHub organisation's picture | The shop's logo, cropped square |
+| `logos/derived/taylordwraps-logo-dark-mode.png` | ✅ Full-colour logo with a white outline on black, 1254×1254 | **Derived, pending Taylor's approval** |
+| `logos/derived/taylordwraps-logo-inverted-white.png` | ✅ One-colour white logo on black, 1254×1254 | **Derived, pending Taylor's approval** |
 
-All four are flattened PNGs with no transparency.
+All four are flattened PNGs with no transparency. The two under `logos/derived/` were made by
+Christopher Wilson with ChatGPT on 1 November 2026 from the shop's logo, so the mark reads on dark
+backgrounds. They are not the shop's own artwork until Taylor says they are; until then, use them
+only where a dark background needs the mark, and say they are working versions. The story of each
+file, with its fingerprint, is in [`PROVENANCE.md`](PROVENANCE.md).
 
-## 🎨 Palette
+## <img src="assets/icons/layers.svg" width="24" height="24" alt=""> Palette
 
 **The logo.** Sampled from the PNGs above, so close rather than official; a master file or the shop's
 print specs would settle them.
@@ -62,19 +83,27 @@ white, set in Helvetica.
 
 The logo's script lettering is part of the drawing; its typeface isn't recorded here.
 
-The pink on this GitHub organization's own pages (`#ec4899`) is a filing colour from the lab, not a
-brand colour.
+The magenta on this GitHub organisation's own pages (`#ec4899`, also this page's banner) is a filing
+colour from the lab, not a brand colour.
 
 <a id="roadmap"></a>
-## 🛣️ Roadmap
+## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> Roadmap
 
 Whenever the shop likes, and only if it likes:
 
 - [ ] Read and correct the wording here.
+- [ ] Say yes, no, or "change this" to the two files under `logos/derived/`.
 - [ ] Swap the PNGs for the shop's master files, with descriptive names (e.g. `taylordwraps-logo-full-colour.svg`).
 - [ ] Confirm official colours and typography.
 
-## 📄 License
+## <img src="assets/icons/file-text.svg" width="24" height="24" alt=""> License
 
-- 📚 **Everything here is all rights reserved**, see [`LICENSE`](LICENSE).
-- 🏷️ **Name, logo and taglines:** see [`TRADEMARKS.md`](TRADEMARKS.md)
+- **Everything here is all rights reserved**, see [`LICENSE`](LICENSE). Please ask before reproducing or redistributing.
+- **Name, logo and taglines:** see [`TRADEMARKS.md`](TRADEMARKS.md).
+- Both are drafts kept ready for the shop, which is free to change them. Not legal advice.
+
+## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
+
+Noticed something? Open an [issue](../../issues) or a pull request against `main`; a person with the role merges with a merge commit, and the ownership, licence and trademark wording is the shop's to settle. Not on GitHub? Reach the shop through [taylordwraps.com](https://taylordwraps.com).
+
+<sub>This front door follows the living [README standard](https://github.com/drasticstatic/my-template/blob/main/README-STANDARD.md). Copy it, improve it. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. The logo files are all rights reserved, see <code>LICENSE</code>.</sub>

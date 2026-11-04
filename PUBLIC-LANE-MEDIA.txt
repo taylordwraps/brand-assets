@@ -1,0 +1,12 @@
+# PUBLIC-LANE-MEDIA.txt — folders whose pictures this repository publishes on purpose
+#
+# A person chose these folders; a machine still reads what it can. The public-lane tripwire
+# (my-template/scripts/scan-public-lane.sh) lets a picture under a folder named here pass when its bytes match its
+# name, and still searches those bytes for credentials. It does not read pixels, so whoever lists a folder is its
+# reader. Pictures under assets/ (this page's banner and icons) pass without being listed.
+#
+# One folder per line, relative to the repository root. A listed folder covers its subfolders. Each folder sits under a
+# header saying who chose it and when. What each picture is, and whether the shop has approved it, is in PROVENANCE.md.
+
+approved by Christopher Wilson | 2026-11-04
+logos   # the shop's logo files; logos/derived/ holds working versions pending Taylor's approval
