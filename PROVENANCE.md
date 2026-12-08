@@ -33,6 +33,25 @@ not to be presented as the shop's own artwork.
 9d329c177969d76e42fcf8281db77e8f56fe2665d6f2b886cc31dc3510932fff  logos/derived/taylordwraps-logo-inverted-white.png
 ```
 
+## The shop's logo with a clear ground (`logos/clear/`)
+
+Made on **8 December 2026 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5])**, for Christopher Wilson,
+so the logo can sit at the foot of a printed page or on any plain page without a white box behind it. **Only the white
+ground outside the logo was taken away**, filled in from the picture's edges; the white inside the letters, which the
+logo's dark outline encloses, stays. The thin rim where the ground met the logo was eased so the edge stays smooth.
+Nothing was redrawn or recoloured, so it reads on light and on dark pages alike. It is the shop's own mark with its
+ground removed, made from the web-sized save above (not a master file).
+
+| File | Made from | Status |
+|---|---|---|
+| `logos/clear/taylordwraps-logo-clear-1024.png`, `-256.png`, `-64.png` | `logos/taylordwraps-logo-full-colour.png`, its white ground taken away, cut to the logo, made square and scaled | The shop's own mark with a clear ground; the 1024 px file is a little larger than the source, so a little soft |
+
+```
+4164ae54727d8c34e6c0b81d87d6ea624ef341c9c7962653e06eed47b2170722  logos/clear/taylordwraps-logo-clear-1024.png
+913142b18927bb61b66b79b5cecb14ef0938d1fc8d2e70c57f601a45893cd94a  logos/clear/taylordwraps-logo-clear-256.png
+bffea747f2bc66e127749077f569b693dd9d90c8ab35cce1ec59f09ce947b487  logos/clear/taylordwraps-logo-clear-64.png
+```
+
 ## This page's own pictures (`assets/`)
 
 Not brand material. `assets/banner.svg` was drawn by the lab's `make-banner.py` on 4 November 2026

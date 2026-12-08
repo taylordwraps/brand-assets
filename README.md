@@ -47,6 +47,7 @@ brand-assets/
 ├── PROVENANCE.md              ← where every picture came from, and its approval status
 ├── PUBLIC-LANE-MEDIA.txt      ← the folder of pictures this repository publishes on purpose
 ├── logos/                     ← the shop's own files
+│   ├── clear/                 ← the shop's logo with its white ground taken away
 │   └── derived/               ← versions made from the logo, pending Taylor's approval
 └── assets/                    ← this page's banner and icons, not brand material
 ```
@@ -55,10 +56,11 @@ brand-assets/
 |---|---|---|
 | `logos/taylordwraps-logo-full-colour.png` | ✅ Full-colour logo on white, 1037×566, from the shop's Facebook page. ⏳ A social-media save, not a master file | The shop's |
 | `logos/taylordwraps-github-avatar.png` | ✅ Full-colour logo on white, square, 1024×1024: the GitHub organisation's picture | The shop's logo, cropped square |
+| `logos/clear/taylordwraps-logo-clear-1024.png`, `-256.png`, `-64.png` | ✅ The full-colour logo with a clear ground, square: only the white outside the logo is gone, so it sits on any plain page, light or dark (2026-12-08) | The shop's logo, ground removed |
 | `logos/derived/taylordwraps-logo-dark-mode.png` | ✅ Full-colour logo with a white outline on black, 1254×1254 | **Derived, pending Taylor's approval** |
 | `logos/derived/taylordwraps-logo-inverted-white.png` | ✅ One-colour white logo on black, 1254×1254 | **Derived, pending Taylor's approval** |
 
-All four are flattened PNGs with no transparency. The two under `logos/derived/` were made by
+The four above `logos/clear/` are flattened PNGs with no transparency; the three in `logos/clear/` have a clear ground. The two under `logos/derived/` were made by
 Christopher Wilson with ChatGPT on 1 November 2026 from the shop's logo, so the mark reads on dark
 backgrounds. They are not the shop's own artwork until Taylor says they are; until then, use them
 only where a dark background needs the mark, and say they are working versions. The story of each
