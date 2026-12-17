@@ -8,6 +8,7 @@ Kept so that nobody has to guess later. Fingerprints are SHA-256 of the committe
 | File | Came from | Original name | Put here | Status |
 |---|---|---|---|---|
 | `logos/taylordwraps-logo-full-colour.png` | The shop's public Facebook page: the logo as the shop shows it | `361242735_771522771641024_7265629706370527582_n.png` (the name a Facebook save produces) | Saved by Christopher Wilson, 1 Nov 2026 | **The shop's own mark.** A web-sized save, 1037×566, not a master file |
+| `logos/taylordwraps-logo-full-colour-redraw.svg` | Measured from `logos/taylordwraps-logo-full-colour.png` and drawn as vector paths on 2026-12-14 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]) | none (a new file) | 2026-12-14 | **A redraw for Taylor to accept or refuse.** The original stays the shop's mark |
 | `logos/taylordwraps-github-avatar.png` | The shop's logo, cropped square for the `taylordwraps` GitHub organisation's picture | `taylordwraps-github-avatar.png` | Made by Christopher Wilson, 1 Nov 2026 | The shop's own mark, unchanged apart from the square crop, 1024×1024 |
 
 ```

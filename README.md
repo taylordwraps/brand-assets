@@ -55,6 +55,7 @@ brand-assets/
 | File | What it is (verified ✅ / to check ⏳) | Status |
 |---|---|---|
 | `logos/taylordwraps-logo-full-colour.png` | ✅ Full-colour logo on white, 1037×566, from the shop's Facebook page. ⏳ A social-media save, not a master file | The shop's |
+| `logos/taylordwraps-logo-full-colour-redraw.svg` | ⏳ A vector redraw of the full-colour logo, drawn by hand on 2026-12-14 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]), for Taylor to accept or refuse; **the original stays the mark**. Flat colours, as in the logo; the white page round it is left out | A helper's redraw of the shop's logo |
 | `logos/taylordwraps-github-avatar.png` | ✅ Full-colour logo on white, square, 1024×1024: the GitHub organisation's picture | The shop's logo, cropped square |
 | `logos/clear/taylordwraps-logo-clear-1024.png`, `-256.png`, `-64.png` | ✅ The full-colour logo with a clear ground, square: only the white outside the logo is gone, so it sits on any plain page, light or dark (2026-12-08) | The shop's logo, ground removed |
 | `logos/derived/taylordwraps-logo-dark-mode.png` | ✅ Full-colour logo with a white outline on black, 1254×1254 | **Derived, pending Taylor's approval** |
