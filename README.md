@@ -66,6 +66,20 @@ backgrounds. They are not the shop's own artwork until Taylor says they are; unt
 only where a dark background needs the mark, and say they are working versions. The story of each
 file, with its fingerprint, is in [`PROVENANCE.md`](PROVENANCE.md).
 
+## <img src="assets/icons/files.svg" width="24" height="24" alt=""> The phone icon: what is live, and how to pick again
+
+Since 17 December 2026 (Christopher: "shall be applied and we can alway show a history and revert to pick again"),
+`taylordwraps.github.io` shows a phone icon of its own, and gives Android a picture to fill its shape (`manifest.webmanifest`).
+Both offers are kept here, in [`logos/phone/`](logos/phone/), at 180, 192 and 512 px:
+
+- **live:** `logo-on-white-*.png`: the shop's logo on white, the ground it was designed on (light by default, as Taylor designed it);
+- **kept:** `dark-mode-logo-*.png`: the shop's own dark-mode logo (`logos/derived/taylordwraps-logo-dark-mode.png`) on its black.
+
+**To pick again,** copy the other offer over the house's four files, in `taylordwraps.github.io`: its `-180.png` over
+`apple-touch-icon.png`, its `-192.png` over `icon-192.png`, and its `-512.png` over both `icon-512.png` and
+`icon-maskable-512.png`. Nothing else changes. **What was there before:** before 17 December 2026 the house named no phone icon (a phone showed a screenshot of the page); the tab was, and still is, the car tile (`assets/favicon.svg` in the house), since the logo is too wide to read at 16 px. Every choice here waits on
+Taylor's word.
+
 ## <img src="assets/icons/layers.svg" width="24" height="24" alt=""> Palette
 
 **The logo.** Sampled from the PNGs above, so close rather than official; a master file or the shop's

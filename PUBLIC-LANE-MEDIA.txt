@@ -10,3 +10,5 @@
 
 approved by Christopher Wilson | 2026-11-04
 logos   # the shop's logo files; logos/derived/ holds working versions pending Taylor's approval
+approved by Christopher Wilson | 2026-12-17
+logos/phone   # the phone icon's two offers (his word of Dec 17: "shall be applied")
